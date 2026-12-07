@@ -1,2 +1,2 @@
-# bargaoui-jinenlkholed-jeu-memory
-jeu memory en HTML, CSS et JavaScript
+# bargaoui-jinenlkholed-to-do-list
+to do list en HTML, CSS et JavaScript
